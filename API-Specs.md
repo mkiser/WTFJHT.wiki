@@ -34,6 +34,7 @@ The second is contained to only the latest post. It's a good start.
 
 Here's a super rough example structure for how this might look:
 
+```
 API
 +All Daily Posts
 ++Post 1
@@ -46,6 +47,7 @@ API
 ++Post n
 ...
 ++Last Post
+```
 
 # Gotchas.
 
